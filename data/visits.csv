@@ -1,0 +1,21 @@
+visit_id,doctor_id,visit_date,wait_mins,rating,feedback_tag
+V0001,D999,2025-06-01,18,4,Polite Staff
+V0002,D003,2025-06-01,24,5,Clear Explanation
+V0003,D001,2025-06-02,12,4,Clean Clinic
+V0004,D002,-5,N/A,Rushed
+V0005,D005,2025-06-02,31,3,Long Wait
+V0006,D004,2025-06-03,15,5,Polite Staff
+V0007,D008,2025-06-03,29,,Long Wait
+V0008,D006,2025-06-04,20,4,Clear Explanation
+V0009,D007,2025-06-04,40,2,Rushed
+V0010,D010,2025-06-05,14,5,Clean Clinic
+V0011,D011,2025-06-05,27,3,Polite Staff
+V0012,D012,2025-06-06,19,4,Clear Explanation
+V0013,D009,2025-06-06,180,1,Long Wait
+V0014,D003,2025-06-07,22,4,Clean Clinic
+V0015,D001,2025-06-07,16,5,Clear Explanation
+V0016,D004,2025-06-08,35,2,Rushed
+V0017,D005,2025-06-08,25,4,Polite Staff
+V0018,D002,2025-06-09,11,N/A,Clean Clinic
+V0002,D003,2025-06-01,24,5,Clear Explanation
+V0003,D001,2025-06-02,12,4,Clean Clinic

@@ -1,0 +1,13 @@
+doctor_id,name,specialty,clinic,joining_date
+D001,Dr. Rao,Cardiology,Central,2021-03-15
+D002,Dr. Kulkarni," cardiology ",Westside,2022-07-01
+D003,Dr. Mehta,Dermatology,Central,2024-01-10
+D004,Dr. Nair,Pediatrics,East,2019-11-20
+D005,Dr. Deshmukh,Orthopedics,Westside,2023-05-12
+D006,Dr. Joshi,General Medicine,Central,2020-02-01
+D007,Dr. Iyer,ENT,East,2025-02-18
+D008,Dr. Sharma,Dermatology,North,2022-09-30
+D009,Dr. Patil,Cardiology,North,2021-12-05
+D010,Dr. Verma,Pediatrics,Westside,not_a_date
+D011,Dr. Kapoor,Orthopedics,Central,2023-10-01
+D012,Dr. Hegde,General Medicine,East,
